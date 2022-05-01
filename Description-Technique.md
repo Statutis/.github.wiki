@@ -7,7 +7,7 @@ Ce choix nous permet de diviser la complexité et facilité la maintenance à lo
 
 Concernant le choix des technologies, nous avons fait le choix de .Net Core pour l'API et la framework javascript React pour le projet frontend.
 
-## React
+## React
 
 Nous avons fait le choix de ce framework, car un de nos membre connaissait déjà cette bibliothèque ,et qu'une second souhaité apprendre et approfondir celle-ci. Nous sommes donc partie sur un projet [Node JS](https://nodejs.org/) avec [Vite.js](https://vitejs.dev/) comme  regroupeur de modules statiques. Nous avons choisi ce dernier au lieu de [Webpack ](https://webpack.js.org/), car Vite.js offre une plus grande rapidité de compilation et un meilleur système de rechargement à chaud.
 
