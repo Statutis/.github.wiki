@@ -1,16 +1,16 @@
 ## Concertes
 
-- `Equipe`: 
-- `Utilisateur`: 
+- `Equipe` : 
+- `Utilisateur` : 
 
-- `Groupe`: 
-- `Service`: 
+- `Groupe` : 
+- `Service` : 
 
-- `Type de vérification`: 
+- `Type de vérification` : 
 
-- `Type de service`: 
+- `Type de service` : 
 
-- `Historique`
+- `Historique` :
 
 ## Type de vérification supporté:
 
