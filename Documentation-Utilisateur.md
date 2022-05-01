@@ -32,6 +32,8 @@ L'état d'un service est vérifié toutes les heures.
 
 ### Se connecter
 
+### Edition du profil
+
 ### Ajouter/Editer/Supprimer une équipe
 
 
