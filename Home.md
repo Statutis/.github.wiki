@@ -24,16 +24,18 @@
 </p>
 
 
-## Projets
-
-| Dêpots | Descripition |
-| --- | --- |
-| Frontent | l'interface web pour l'application |
-| API | API Rest et tâches cron de notre logiciel |
-| docker-compose | instruction de deploiement en production |
-
 
 - [[Méthodologie de gestion de projets]]
 - [[Description Technique]]
 - [[Contributions]]
 - [[Documentation Utilisateur]]
+
+
+## Projets
+
+| Dêpots | Descripition |
+| --- | --- |
+| [Frontent](https://github.com/statutis/frontend) | l'interface web pour l'application |
+| [API](https://github.com/statutis/api) | API Rest et tâches cron de notre logiciel |
+| [docker-compose](https://github.com/statutis/docker-compose) | instruction de deploiement en production |
+
