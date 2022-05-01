@@ -35,5 +35,5 @@
 
 - [[Méthodologie de gestion de projets]]
 - [[Description Technique]]
-- [[Contribution]]
+- [[Contributions]]
 - [[Documentation Utilisateur]]
