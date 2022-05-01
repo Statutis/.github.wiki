@@ -15,10 +15,21 @@ Nous avons également mise en place des bibliothèque comme :
 - [Typescript](https://www.typescriptlang.org/) : aussi bien pour forcer la cohérence dans nos composant, que pour découvrir ce module
 - [eslint](https://eslint.org/) : pour maintenir une certaine qualité de code
 - [postcss](https://postcss.org/) et [autoprefixer](https://github.com/postcss/autoprefixer) : pour rendre compatible notre site sur plusieurs navigateur, pour ces deux modules nous supportons les deux dernières versions des navigateur qui sont utilisés par plus 1% de la population.
+- [Redux](https://redux.js.org/) : pour la gestion des états globaux à notre application
 
 ### .Net core
 
+Ce choix technique est motivé par notre bonne connaissance du langage C# et par le fait que l'un nos membre habitué par .net Core 3.1 souhaite approfondir .Net Core 6.0.
 
+Nous avons également d'utiliser une division en mode n-tiers (6 couches) pour le développement de notre application :
+- `Statutis.Entity` : contenant les classes représentant les concepts de base notre application (exemple: Service, Utilisateur, ...)
+- `Statutis.Core` : regroupant les interfaces de nos services  destinées à la couche buisness et repository
+- `Statutis.DbRepository` : couche où se trouve l'implémentation des respository destinés à la base de donnée, ainsi que l'implémentation pour [EntityFrameworkCore](https://docs.microsoft.com/fr-fr/ef/core/). Nous avons fait le choix d'utiliser cet ORM pour la partie base de donnée car nos membres connaissent très bien cette technologie.
+- `Statutis.Buisness` : contenant l'implémentation de la logique métier de notre application
+- `Statutis.Cron` : c'est dans ce projet où ce trouve les tâches planifiés de notre application (exemple : vérification de l'état des services, ...)
+- `Statutis.API` : cet couche contient la partie API Rest de notre application.
+
+Concernant la qualité de code nous avons décidé de nous compté de suivre les conseils fournit par le compilateur (les warnings). Pour la documentation de notre API, nous avons utilisé Open API (et Swagger UI pour l'affichage) qui est le format de documentation le plus connu pour les API Rest.
 
 ## Environnement de développement
 
