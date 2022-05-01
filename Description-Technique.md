@@ -24,6 +24,7 @@ Pour concevoir le design nous avons utiliser l'application en ligne [Figma](http
 
 _Vous pouvez également retrouver notre projet de brainstorming sur figma : [voir le projet de brainstorming](https://www.figma.com/file/sxMsO2zrfFOGmSxKbfHpzf/Brainstorming?node-id=0%3A1)_
 
+On peut également consulté les différents éléments de design en allant sur la route [/_ui](https://statutis.silvain.eu/_ui) du projet frontend.
 
 ### .Net core
 
