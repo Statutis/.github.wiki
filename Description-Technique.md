@@ -49,5 +49,7 @@ Concernant la qualité de code nous avons décidé de nous compté de suivre les
 
 [Voir le dépôt](https://github.com/Statutis/api/README.md)
 
-## Déploiment
+## Déploiement
 
+Comme serveur de production, nous avons opté pour un serveur VPS (Virtual Private Server) chez l'hébergeur Français OVH à 3,49 € par mois avec 1 cœur CPU, 2 Go de ram, 40 Go en SSD MVMe et 250 Mbits/s de bande passante. Au niveau de l'architecture de déploiement, nous avons opté pour [Docker](https://www.docker.com/), car c'est une technologie éprouvé et que nous connaissons bien.
+Pour déployer notre logiciel, nous utilisons le logiciel d'automatisation [Ansible](https://docs.ansible.com/) avec notamment le rôle [Ansistrano](https://ansistrano.com/). Et pour lancer ces actions de déploiement, nous utilisons les [Github actions](https://github.com/features/actions) qui se déclenchent automatiquement lors de la modification de banche principale. A noter que toutes ces instructions lié au déploiement sont contenues dans le projet [docker-compose](https://github.com/Statutis/docker-compose).
