@@ -17,6 +17,14 @@ Nous avons également mise en place des bibliothèque comme :
 - [postcss](https://postcss.org/) et [autoprefixer](https://github.com/postcss/autoprefixer) : pour rendre compatible notre site sur plusieurs navigateur, pour ces deux modules nous supportons les deux dernières versions des navigateur qui sont utilisés par plus 1% de la population.
 - [Redux](https://redux.js.org/) : pour la gestion des états globaux à notre application
 
+
+#### Conception du design
+
+Pour concevoir le design nous avons utiliser l'application en ligne [Figma](https://www.figma.com/) : [voir notre projet](https://www.figma.com/file/fZv1APyOnbNIlEDWyHhWUn/WS-Status?node-id=11%3A152).
+
+_Vous pouvez également retrouver notre projet de brainstorming sur figma : [voir le projet de brainstorming](https://www.figma.com/file/sxMsO2zrfFOGmSxKbfHpzf/Brainstorming?node-id=0%3A1)_
+
+
 ### .Net core
 
 Ce choix technique est motivé par notre bonne connaissance du langage C# et par le fait que l'un nos membre habitué par .net Core 3.1 souhaite approfondir .Net Core 6.0.
