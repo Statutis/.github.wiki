@@ -57,7 +57,7 @@ Tous les utilisateurs identifiés peuvent ajouter une équipe et voir une équip
 
 ### Ajouter/Editer/Supprimer un groupe
 
-- Lister : [https://statutis.silvain.eu/groups](https://statutis.silvain.eu/groups)
+- Lister : [https://statutis.silvain.eu/search](https://statutis.silvain.eu/search)
 - Ajouter : [https://statutis.silvain.eu/groups/add](https://statutis.silvain.eu/groups/add)
 
 
