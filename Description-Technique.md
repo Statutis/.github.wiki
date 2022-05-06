@@ -44,11 +44,11 @@ Concernant la qualité de code nous avons décidé de nous compté de suivre les
 
 ### Fontend
 
-[Voir le dépôt](https://github.com/Statutis/frontend/README.md)
+[Voir le dépôt](https://github.com/Statutis/frontend/blob/main/README.md)
 
 ### API
 
-[Voir le dépôt](https://github.com/Statutis/api/README.md)
+[Voir le dépôt](https://github.com/Statutis/api/blob/main/README.md)
 
 ## Déploiement
 
