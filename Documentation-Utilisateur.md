@@ -1,4 +1,4 @@
-## Concertes
+## Conceptes
 
 - `Utilisateur` :  il s'agit d'un individu qui s'identifie par une adresse email. C'est le point d'entré de notre application.
 - `Equipe` : Regroupe plusieurs utilisateurs
