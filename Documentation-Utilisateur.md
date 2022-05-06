@@ -14,7 +14,7 @@
 
 - `Historique` : permet de stocker l'évolution des états des services
 
-## Type de vérification supporté:
+## Les types de vérifications supportés :
 
 - Ping
 - DNS : avec possibilité de vérifié le retour
@@ -25,8 +25,8 @@ L'état d'un service est vérifié toutes les heures.
 
 ## Droits 
 
-- Une équipe est considéré comme public, si elle est lièe à au moins un groupe qui est public
-- Un service est considéré comme public, si il est appartient à un groupe public
+- Une équipe est considéré comme public, si elle est liée à au moins un groupe qui est public
+- Un service est considéré comme public, s'il appartient à un groupe public
 
 ## Manuel d'utilisation
 
@@ -40,7 +40,7 @@ Permet de créer un nouvel utilisateur.
 
 - Url : [https://statutis.silvain.eu/login](https://statutis.silvain.eu/login)
 
-Le formulaire de cette page nécessite l'adresse email d'un utilisateur et de son mot de passe. Ce qui permet à l'application permet d'identifier la personne qui utilise le logiciel, et par conséquent de déterminer les différents droits qu'il dispose.
+Le formulaire de cette page nécessite l'adresse email d'un utilisateur et de son mot de passe. Ce qui permet à l'application d'identifier la personne qui utilise le logiciel, et par conséquent de déterminer les différents droits qu'il dispose.
 
 ### Edition du profil
 
@@ -55,17 +55,17 @@ Permet à un utilisateur identifier de modifier son avatar, ses informations per
 
 Tous les utilisateurs identifiés peuvent ajouter une équipe et voir une équipe, mais seul les membres d'une équipe peuvent supprimer ou modifier les informations ainsi que l'avatar.
 
-Si aucun utilisateur est connecté, alors il sera possible seulement de consulté les équipes qui sont publics (dispose d'au un moins groupe public)  : impossible de modifier ou supprimer.
+Si aucun utilisateur est connecté, alors il sera possible seulement de consulté les équipes qui sont publics (dispose au moins un groupe public) : impossible de modifier ou supprimer.
 
 ### Ajouter/Editer/Supprimer un groupe
 
 - Lister : [https://statutis.silvain.eu/search](https://statutis.silvain.eu/search)
 - Ajouter : [https://statutis.silvain.eu/groups/add](https://statutis.silvain.eu/groups/add)
 
-Tous les utilisateurs identifiés peuvent ajouter un groupe dans des équipes auquel il appartient. Tout les utilisateurs ont la possibilité un groupe (qui soit public ou non) mais il ne pourra la modifier ou supprimer seulement si il appartient à une équipe.
+Tous les utilisateurs identifiés peuvent ajouter un groupe dans des équipes auquel ils appartiennent. Tous les utilisateurs ont la possibilité de créer un groupe (qui soit public ou non) mais il ne pourra la modifier ou supprimer seulement s'il appartient à une équipe.
 
 Si aucun utilisateur est connecté, alors il sera possible seulement de consulté les groupes qui sont publics : impossible de modifier ou supprimer.
 
 ### Ajouter/Editer/Supprimer un service
 
-Pour ajouter, éditer et supprimer un service il faut être identifier et disposer des droits sur le groupe cible. Mais pour pouvoir le consulter il faut soit être identifier et disposer des droits sur le groupe soit que le groupe cible soit public.
+Pour ajouter, éditer et supprimer un service il faut être identifier et disposer des droits sur le groupe cible. Mais pour pouvoir le consulter il faut soit être identifié et disposer des droits sur le groupe soit que le groupe cible soit public.
