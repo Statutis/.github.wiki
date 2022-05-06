@@ -55,6 +55,8 @@ Permet à un utilisateur identifier de modifier son avatar, ses informations per
 
 Tous les utilisateurs identifiés peuvent ajouter une équipe et voir une équipe, mais seul les membres d'une équipe peuvent supprimer ou modifier les informations ainsi que l'avatar.
 
+Si aucun utilisateur est connecté, alors il sera possible seulement de consulté les équipes qui sont publics (dispose d'au un moins groupe public)  : impossible de modifier ou supprimer
+
 ### Ajouter/Editer/Supprimer un groupe
 
 - Lister : [https://statutis.silvain.eu/search](https://statutis.silvain.eu/search)
