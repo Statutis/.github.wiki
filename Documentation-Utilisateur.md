@@ -32,33 +32,33 @@ L'état d'un service est vérifié toutes les heures.
 
 ### S'inscrire
 
-Url : [https://statutis.silvain.eu/register](https://statutis.silvain.eu/register)
+- Url : [https://statutis.silvain.eu/register](https://statutis.silvain.eu/register)
 
 Permet de créer un nouvel utilisateur.
 
 ### Se connecter
 
-Url : [https://statutis.silvain.eu/login](https://statutis.silvain.eu/login)
+- Url : [https://statutis.silvain.eu/login](https://statutis.silvain.eu/login)
 
 Le formulaire de cette page nécessite l'adresse email d'un utilisateur et de son mot de passe. Ce qui permet à l'application permet d'identifier la personne qui utilise le logiciel, et par conséquent de déterminer les différents droits qu'il dispose.
 
 ### Edition du profil
 
-Url : [https://statutis.silvain.eu/profil](https://statutis.silvain.eu/profil)
+- Url : [https://statutis.silvain.eu/profil](https://statutis.silvain.eu/profil)
 
 Permet à un utilisateur identifier de modifier son avatar, ses informations personnels ainsi que son mot de passe.
 
 ### Ajouter/Editer/Supprimer une équipe
 
-Lister : [https://statutis.silvain.eu/teams](https://statutis.silvain.eu/teams)
-Ajouter : [https://statutis.silvain.eu/teams/add](https://statutis.silvain.eu/teams/add)
+- Lister : [https://statutis.silvain.eu/teams](https://statutis.silvain.eu/teams)
+- Ajouter : [https://statutis.silvain.eu/teams/add](https://statutis.silvain.eu/teams/add)
 
 Tous les utilisateurs identifiés peuvent ajouter une équipe et voir une équipe, mais seul les membres d'une équipe peuvent supprimer ou modifier les informations ainsi que l'avatar.
 
 ### Ajouter/Editer/Supprimer un groupe
 
-Lister : [https://statutis.silvain.eu/groups](https://statutis.silvain.eu/groups)
-Ajouter : [https://statutis.silvain.eu/groups/add](https://statutis.silvain.eu/groups/add)
+- Lister : [https://statutis.silvain.eu/groups](https://statutis.silvain.eu/groups)
+- Ajouter : [https://statutis.silvain.eu/groups/add](https://statutis.silvain.eu/groups/add)
 
 
 
