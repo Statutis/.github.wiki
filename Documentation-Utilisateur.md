@@ -50,9 +50,18 @@ Permet à un utilisateur identifier de modifier son avatar, ses informations per
 
 ### Ajouter/Editer/Supprimer une équipe
 
+Lister : [https://statutis.silvain.eu/teams](https://statutis.silvain.eu/teams)
+Ajouter : [https://statutis.silvain.eu/teams/add](https://statutis.silvain.eu/teams/add)
+
+Tous les utilisateurs identifiés peuvent ajouter une équipe et voir une équipe, mais seul les membres d'une équipe peuvent supprimer ou modifier les informations ainsi que l'avatar.
 
 ### Ajouter/Editer/Supprimer un groupe
 
+Lister : [https://statutis.silvain.eu/groups](https://statutis.silvain.eu/groups)
+Ajouter : [https://statutis.silvain.eu/groups/add](https://statutis.silvain.eu/groups/add)
+
+
 
 ### Ajouter/Editer/Supprimer un service
+
 
