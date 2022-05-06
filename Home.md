@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  L'appplication Statutis a pour objectif de vérifier la disponibilité de vos services (exemple : Site web), ainsi que ce dernier fonctionne correctement. Pour cela, ce logiciel se base su différent mode de vérification comme des requêtes HTTP ou DNS, et vous permez d'en controller le résultat (dans une certaine mesure). Statutis est développé par <a href="https://github.com/Miithrandiir">Simon HEBAN</a> et <a href="https://github.com/silvainlud">Ludwig SILVAIN</a>.
+  L'appplication Statutis a pour objectif de vérifier la disponibilité de vos services (exemple : Site web), ainsi que si ce dernier fonctionne correctement. Pour cela, ce logiciel se base sur différent mode de vérification comme des requêtes HTTP ou DNS, et vous permet de contrôler le résultat (dans une certaine mesure). Statutis est développé par <a href="https://github.com/Miithrandiir">Simon HEBAN</a> et <a href="https://github.com/silvainlud">Ludwig SILVAIN</a>.
 </p>
 
 
@@ -33,9 +33,9 @@
 
 ## Projets
 
-| Dêpots | Descripition |
+| Dépôts | Description |
 | --- | --- |
-| [Frontent](https://github.com/statutis/frontend) | l'interface web pour l'application |
+| [Frontend](https://github.com/statutis/frontend) | l'interface web pour l'application |
 | [API](https://github.com/statutis/api) | API Rest et tâches cron de notre logiciel |
-| [docker-compose](https://github.com/statutis/docker-compose) | instruction de deploiement en production |
+| [docker-compose](https://github.com/statutis/docker-compose) | instruction de déploiement en production |
 
