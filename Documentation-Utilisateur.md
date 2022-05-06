@@ -68,4 +68,4 @@ Si aucun utilisateur est connecté, alors il sera possible seulement de consult�
 
 ### Ajouter/Editer/Supprimer un service
 
-Pour ajouter un service il faut être identifier et disposer des droits sur le groupe cible
+Pour ajouter, éditer et supprimer un service il faut être identifier et disposer des droits sur le groupe cible. Mais pour pouvoir le consulter il faut soit être identifier et disposer des droits sur le groupe soit que le groupe cible soit public.
