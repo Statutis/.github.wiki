@@ -1,16 +1,18 @@
 ## Concertes
 
-- `Equipe` : 
-- `Utilisateur` : 
+- `Utilisateur` :  il s'agit d'un individu qui s'identifie par une adresse email. C'est le point d'entré de notre application.
+- `Equipe` : Regroupe plusieurs utilisateurs
 
-- `Groupe` : 
-- `Service` : 
 
-- `Type de vérification` : 
+- `Service` : est une cible pour laquelle on veut obtenir son état (ex : Site Web en ligne ou non)
+- `Groupe` : un regroupement de services, et qui appartient à une ou plusieurs équipes
 
-- `Type de service` : 
 
-- `Historique` :
+- `Type de vérification` : la méthode utilisée pour vérifier l'état d'un service
+
+- `Type de service` : une étiquette donné à un service (juste à titre informatif)
+
+- `Historique` : permet de stocker l'évolution des états des services
 
 ## Type de vérification supporté:
 
