@@ -55,15 +55,17 @@ Permet à un utilisateur identifier de modifier son avatar, ses informations per
 
 Tous les utilisateurs identifiés peuvent ajouter une équipe et voir une équipe, mais seul les membres d'une équipe peuvent supprimer ou modifier les informations ainsi que l'avatar.
 
-Si aucun utilisateur est connecté, alors il sera possible seulement de consulté les équipes qui sont publics (dispose d'au un moins groupe public)  : impossible de modifier ou supprimer
+Si aucun utilisateur est connecté, alors il sera possible seulement de consulté les équipes qui sont publics (dispose d'au un moins groupe public)  : impossible de modifier ou supprimer.
 
 ### Ajouter/Editer/Supprimer un groupe
 
 - Lister : [https://statutis.silvain.eu/search](https://statutis.silvain.eu/search)
 - Ajouter : [https://statutis.silvain.eu/groups/add](https://statutis.silvain.eu/groups/add)
 
+Tous les utilisateurs identifiés peuvent ajouter un groupe dans des équipes auquel il appartient. Tout les utilisateurs ont la possibilité un groupe (qui soit public ou non) mais il ne pourra la modifier ou supprimer seulement si il appartient à une équipe.
 
+Si aucun utilisateur est connecté, alors il sera possible seulement de consulté les groupes qui sont publics : impossible de modifier ou supprimer.
 
 ### Ajouter/Editer/Supprimer un service
 
-
+Pour ajouter un service il faut être identifier et disposer des droits sur le groupe cible
