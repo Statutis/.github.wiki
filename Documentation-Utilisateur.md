@@ -32,9 +32,21 @@ L'état d'un service est vérifié toutes les heures.
 
 ### S'inscrire
 
+Url : [https://statutis.silvain.eu/register](https://statutis.silvain.eu/register)
+
+Permet de créer un nouvel utilisateur.
+
 ### Se connecter
 
+Url : [https://statutis.silvain.eu/login](https://statutis.silvain.eu/login)
+
+Le formulaire de cette page nécessite l'adresse email d'un utilisateur et de son mot de passe. Ce qui permet à l'application permet d'identifier la personne qui utilise le logiciel, et par conséquent de déterminer les différents droits qu'il dispose.
+
 ### Edition du profil
+
+Url : [https://statutis.silvain.eu/profil](https://statutis.silvain.eu/profil)
+
+Permet à un utilisateur identifier de modifier son avatar, ses informations personnels ainsi que son mot de passe.
 
 ### Ajouter/Editer/Supprimer une équipe
 
