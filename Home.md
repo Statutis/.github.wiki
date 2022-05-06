@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h1 align="center">Statutis</br>Les statuts de vos services</h1>
+<h1 align="center">Statutis<br/>Les statuts de vos services</h1>
 <p align="center">
   <a href="https://statutis.silvain.eu/">Site WEB</a>
   |
